@@ -4,7 +4,7 @@ Documento de avance:
 
 ## Items de Entrega
 
-* Parametrización de integración continua / despliegue continuo (10 puntos):
+* Parametrización de integración continua / despliegue continuo:
 * Sprint Backlog y asignación por integrante: [Enlace](Sprint-backlog-y-asignaciones-por-integrante)
 * Commits y Pull Requests: [Enlace](Commits-realizados-y-Pull-requests)
 * Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
