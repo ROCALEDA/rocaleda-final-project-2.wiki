@@ -1,6 +1,6 @@
 ## Commits realizados
 
-A través de los repos de GitHub, según el repo correspondiente, se sigue el flujo de trabajo previamente definido (Ver Sección d.). En cada repo se puede ver la historia de commits siguiendo el enlace Commits.
+A través de los repos de GitHub, según el repo correspondiente, se sigue el flujo de trabajo previamente definido. Ver [Flujo de trabajo y estrategia de versionamiento](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento). En cada repo se puede ver la historia de commits siguiendo el enlace Commits.
 
 Para aplicación web y aplicación móvil se maneja un repo en cada uno, mientras que para los componentes back, al ser microservicios basados en App Engine, se maneja un repositorio por cada microservicio a implementar. A continuación, los enlaces a los repos trabajados en la semana: 
 
