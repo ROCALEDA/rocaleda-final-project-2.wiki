@@ -1,8 +1,8 @@
-Bienvenidos a la Wiki de la implementación del proyecto de ABC Jobs
+# Implementación proyecto ABC Jobs
 
-**Por:**
-Camilo Sánchez
-Daniela Castellanos
-Cristian Toro
-Roberto Parra
+**Integrantes:**
+1. Camilo Sánchez
+2. Daniela Castellanos
+3. Cristian Toro
+4. Roberto Parra
 
