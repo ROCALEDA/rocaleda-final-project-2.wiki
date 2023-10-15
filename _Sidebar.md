@@ -2,6 +2,7 @@
 * [Entrega Semana 1](Semana-1-%5BSprint-1%5D)
 * [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Sprint backlog y asignaciones por integrante](Sprint-backlog-y-asignaciones-por-integrante)
+* [Commits realizados y Pull requests](Commits-realizados-y-Pull-requests)
 ----------
 #### Semana 2 - Cierre Sprint 1
 * [Entrega Semana 2](Entrega-semana-2)
