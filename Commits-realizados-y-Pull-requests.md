@@ -13,8 +13,13 @@ Para aplicación web y aplicación móvil se maneja un repo en cada uno, mientra
 
 ## Pull Requests
 
-Antes de realizar merge a la rama develop se arma un Pull Request para recibir Peer Review del código generado y recomendaciones o anotaciones a través de Reviews de Pull Request provisto por GitHub. Enlace: [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/boards/1) 
+Antes de realizar merge a la rama develop se arma un Pull Request para recibir Peer Review del código generado y recomendaciones o anotaciones a través de Reviews de Pull Request provisto por GitHub. 
 
 ![Ejemplo Pull Request](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/46de61e3-765b-4e9c-9fd2-f500cf03c8d9)
+
+Para acceder a los Pull Requests no olvide dar clic en Pull requests según el componente desarrollado. Filtré por Pull requests que se encuentren cerrados usando el filtro `is:closed`.
+
+![Ejemplo filtro](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/2b528668-3d56-41ef-885f-5d3db60cebfb)
+
 
 
