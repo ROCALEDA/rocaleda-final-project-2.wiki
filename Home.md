@@ -10,7 +10,7 @@ Somos ROCALEDA, el Grupo 9 para el Proyecto Final de la Maestría de Ingeniería
 |-----------------------------------|-------------------------------|
 |Lizeth Daniela Castellanos Alfonso |ld.castellanos@uniandes.edu.co |
 |Camilo Alejandro Sánchez Cruz      |ca.sanchezc12@uniandes.edu.co  |
-|W. Roberto Parra                   |w.parrav@uniandes.edu.co       |
+|Washington Roberto Parra Vásquez   |w.parrav@uniandes.edu.co       |
 |Cristian Leonardo Toro Sarmiento   |c.toros@uniandes.edu.co        |
 
 Para encontrar la documentación de reporte de Avance del proyecto correspondiente a una semana, navegue la wiki usando el menú ubicado en la parte derecha.
