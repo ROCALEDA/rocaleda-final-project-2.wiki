@@ -9,7 +9,8 @@ Documento de avance:
 * Commits y Pull Requests: [Enlace](Commits-realizados-y-Pull-requests)
 * Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * Ejecución de pruebas:
-* Peer review: [Peer Review](Peer-Review)
+* Peer review: [Enlace](Peer-Review)
+* Revisión automática de código: No aplica. Por temas de tiempo no se monta un sistema de revisión.
 
 ### Evidencias de avance semanal
 
@@ -19,7 +20,7 @@ Documento de avance:
 
 ### Tablero del Proyecto
 
-Enlace: 
+Enlace: [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/boards/1)
 
 ### Video con evidencias
 
