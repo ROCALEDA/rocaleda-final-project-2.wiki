@@ -6,3 +6,8 @@
 3. Cristian Toro
 4. Roberto Parra
 
+
+## Avances del proyecto
+
+1. [Semana 1 [Sprint 1]](Semana 1 [Sprint 1])
+
