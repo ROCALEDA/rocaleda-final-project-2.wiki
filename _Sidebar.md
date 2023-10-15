@@ -1,5 +1,6 @@
 #### Semana 1 - Sprint 1
 * [Entrega Semana 1](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Semana-1-%5BSprint-1%5D)
+* [Flujo de trabajo y Estrategia de versionamiento](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento)
 ----------
 #### Semana 2 - Cierre Sprint 1
 * [Entrega Semana 2](Entrega-semana-2)
