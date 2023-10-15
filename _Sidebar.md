@@ -1,24 +1,24 @@
-#### Semana 1
-* [Entrega Semana 1](Entrega-semana-1)
+#### Semana 1 - Sprint 1
+* [Entrega Semana 1](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Semana-1-%5BSprint-1%5D)
 ----------
-#### Semana 2
+#### Semana 2 - Cierre Sprint 1
 * [Entrega Semana 2](Entrega-semana-2)
 ----------
-#### Semana 3
+#### Semana 3 - Sprint 2
 * [Entrega Semana 3](Entrega-semana-3)
 ----------
-#### Semana 4
+#### Semana 4 - Cierre Sprint 2
 * [Entrega Semana 4](Entrega-semana-4)
 ----------
-#### Semana 5
+#### Semana 5 - Sprint 3
 * [Entrega Semana 5](Entrega-semana-5)
 ----------
-#### Semana 6
+#### Semana 6 - Sprint 3
 * [Entrega Semana 6](Entrega-semana-6)
 ----------
-#### Semana 7
+#### Semana 7 - Cierre Sprint 3
 * [Entrega Semana 7](Entrega-semana-7)
 ----------
-#### Semana 8
+#### Semana 8 - Final de Proyecto
 * [Entrega Semana 8](Entrega-semana-8)
 ----------
