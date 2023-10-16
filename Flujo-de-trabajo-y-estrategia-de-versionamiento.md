@@ -25,6 +25,8 @@
 
 Se usa una variante de Gitflow donde no se arman branches release, y en cambio cada vez que hay merge exitoso a develop, se realiza un merge a main desde develop para disparar el proceso de Despliegue Continuo ya definido.
 
+Por temas de tiempo y costos no se manejan branches tipo QA, UAT, etc.
+
 ### Acuerdos
 
 | Acción                    | Quién   | Cuándo                                                         | Dónde     |
