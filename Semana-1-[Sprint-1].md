@@ -4,7 +4,7 @@ Documento de avance:
 
 ## Items de Entrega
 
-* Parametrización de integración continua / despliegue continuo:
+* Parametrización de integración continua / despliegue continuo: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Integraci%C3%B3n-continua-y-despliegue-continuo)
 * Sprint Backlog y asignación por integrante: [Enlace](Sprint-backlog-y-asignaciones-por-integrante)
 * Commits y Pull Requests: [Enlace](Commits-realizados-y-Pull-requests)
 * Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
