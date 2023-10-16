@@ -14,9 +14,9 @@ Documento de avance:
 
 ### Evidencias de avance semanal
 
-* Burndown chart:
-* Velocity chart:
-* Value chart:
+* Burndown chart: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Evidencias-de-avance-semanal)
+* Velocity chart: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Evidencias-de-avance-semanal)
+* Value chart: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Evidencias-de-avance-semanal)
 
 ### Tablero del Proyecto
 
