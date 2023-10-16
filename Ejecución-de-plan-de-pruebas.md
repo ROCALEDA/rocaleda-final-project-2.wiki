@@ -22,4 +22,7 @@ El cual crea una nueva versión del servicio correspondiente en App Engine (en l
 
 ![image](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/17169037/919a9bd1-715c-44d9-b87e-f00d813196da)
 
+También, a pesar de que aún no se ha hecho foco sobre las pruebas unitarias en frontend debido a la cadencia de desarrollo, se puede ver en este ejemplo del proyecto web que ya se encuentra configurado el pipeline de integración y despliegue continuo
+
+![image](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/17169037/9c51c930-6c59-4208-811b-29dabf7a0588)
 
