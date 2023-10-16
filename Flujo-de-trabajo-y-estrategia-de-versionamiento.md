@@ -21,16 +21,19 @@
 ### Flujo
 ---
 
-![image](https://user-images.githubusercontent.com/98668775/187054311-0fc3c4bd-40d4-494f-891e-e5ede0f0e33b.png)
+![Workflow ROCALEDA](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/42bc21f4-44de-4cea-b9d6-b3f37273dbdf)
+
+Se usa una variante de Gitflow donde no se arman branches release, y en cambio cada vez que hay merge exitoso a develop, se realiza un merge a main desde develop para disparar el proceso de Despliegue Continuo ya definido.
 
 ### Acuerdos
 
 | Acción                    | Quién   | Cuándo                                                         | Dónde     |
 |---------------------------|---------|----------------------------------------------------------------|-----------|
-| Clonar repos localmente   | Todos   | Al inicio del proyecto                                         | En los directorios de las máquinas locales de cada participante |
+| Clonar repos localmente   | Todos   | Al inicio del proyecto, y cuando nace un nuevo microservicio   | En los directorios de las máquinas locales de cada participante |
 | Crear rama develop        | Todos   | Al inicio del proyecto, y cada vez que se genere un nuevo microservicio | Desde rama main |
+| Crear rama feature        | Todos   | Al empezar a trabajar en una nueva funcionalidad del proyecto Ej: <<feature/FPM-66_controller>> | Rama develop |   
+| Merge a rama develop      | Todos   | Al finalizar el ciclo de desarrollo de una historia            | Desde rama feature |
 | Merge a rama main         | Todos   | Al finalizar las funcionalidades de cada Sprint                | Desde rama develop |
 | Pull                      | Todos   | Antes y despúes de trabajar en funcionalidades de ABC Jobs     | Rama feature |
 | Push                      | Todos   | Al finalizar el trabajo realizado por día/semana               | Rama feature |
 | Merge                     | Todos   | Al verificar los test y las pruebas de funcionalidad localmente | Rama develop    |
-| Crear rama feature        | Todos   | Al empezar a trabajar en una nueva funcionalidad del proyecto Ej: <<feature/FPM-66_controller>> | Rama develop |   
