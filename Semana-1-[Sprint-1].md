@@ -8,7 +8,7 @@ Documento de avance:
 * Sprint Backlog y asignación por integrante: [Enlace](Sprint-backlog-y-asignaciones-por-integrante)
 * Commits y Pull Requests: [Enlace](Commits-realizados-y-Pull-requests)
 * Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
-* Ejecución de pruebas:
+* Ejecución de pruebas: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas)
 * Peer review: [Enlace](Peer-Review)
 * Revisión automática de código: No aplica. Por temas de tiempo no se monta un sistema de revisión.
 
