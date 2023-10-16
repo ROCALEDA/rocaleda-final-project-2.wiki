@@ -8,7 +8,7 @@ Enlace: [Backlogs](https://rocaleda.atlassian.net/jira/software/projects/FPM/boa
 
 ## Asignaciones por Integrante
 
-Se usa el Board entregado por el proyecto Jira armado para el proyecto en curso, y desde el mismo se manejan todo el trabajo hecho durante el proyecto. Enlace: [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/boards/1) 
+Junto a asignación preliminar de historias desde vista de Backlog, se usa el Board entregado por el proyecto Jira armado para el proyecto en curso, y desde el mismo se manejan todo el trabajo hecho durante el proyecto. Enlace: [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/boards/1) 
 
 Se manejan 4 columnnas: 
 
