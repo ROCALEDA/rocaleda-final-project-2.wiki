@@ -6,5 +6,5 @@ Puede ver el archivo Excel compartido acá:
 
 Se incluye también los comandos para poder generar el reporte desde otros entornos.
 
-[Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/c_toros_uniandes_edu_co/ETZ5DHnBF_1Bkvp5Pp9xWIEBPzyI2xTFThOyDAzqSSs2Hg?e=gK7VpL)
-[PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EV932QrD639Gp_9pzMG061cBSaaiQRpEmg4HC0HgVcc8bg?e=0mR9BQ)
+* [Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/c_toros_uniandes_edu_co/ETZ5DHnBF_1Bkvp5Pp9xWIEBPzyI2xTFThOyDAzqSSs2Hg?e=gK7VpL)
+* [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EV932QrD639Gp_9pzMG061cBSaaiQRpEmg4HC0HgVcc8bg?e=0mR9BQ)
