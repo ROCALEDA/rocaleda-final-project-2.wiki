@@ -25,7 +25,8 @@
 |----------------------|----------|
 | main                 | Esta rama contiene el código fuente que se distribuye con despliegue continuo al entorno nube respectivo. |
 | develop              | En esta rama se integran los cambios desarrollados en cada feature. |
-| feature/<jira_issue>_description | Cada rama feature, contiene la implementación de una funcionalidad o historia de usuario. Se recomienda nombrar usando codigo de Jira (ejemplo FPM66) más descripción en lowerCamelCase |
+| feature/<jira_issue>_description | Cada rama feature, contiene la implementación de una funcionalidad o historia de usuario. Se recomienda nombrar usando codigo de Jira (ejemplo FPM66) más descripción en lowerCamelCase. Ejemplo, `feature/FPM-333_testcreation` |
+| <fix/hotfix>/description | Se generan branches adicionales para reparar defectos que pueden o no estar asociados a una historia de usuario. Se pone el número de historia de usuario más una descripcion breve del defecto a arreglar, ejemplo `hotfix/FPM-222_missingid` . O se pone simplemente el defecto detectado, ejemplo, `fix/dbconnection` |
 
 ### Flujo
 ---
