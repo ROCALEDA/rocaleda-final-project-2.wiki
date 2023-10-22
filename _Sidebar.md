@@ -1,10 +1,11 @@
-#### Semana 1 - Sprint 1
-* [Entrega Semana 1](Semana-1-%5BSprint-1%5D)
+#### Enlaces generales:
 * [Integración continua y despliegue continuo](Integración-continua-y-despliegue-continuo)
 * [Sprint backlog y asignaciones por integrante](Sprint-backlog-y-asignaciones-por-integrante)
 * [Commits realizados y Pull requests](Commits-realizados-y-Pull-requests)
 * [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Ejecución de plan de pruebas](Ejecución-de-plan-de-pruebas)
+#### Semana 1 - Sprint 1
+* [Entrega Semana 1](Semana-1-%5BSprint-1%5D)
 * [Evidencias de avance semanal](Evidencias-de-avance-semanal)
     * [Burndown chart](Evidencias-de-avance-semanal#burndown-chart)
     * [Velocity chart](Evidencias-de-avance-semanal#velocity-chart)
