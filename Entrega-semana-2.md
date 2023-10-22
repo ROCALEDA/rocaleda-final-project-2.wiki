@@ -16,10 +16,10 @@ Desde el nuevo flujo de actions se disparan pruebas unitarias de rocaleda-fp-aut
 
 * Burndown chart: Ver artículo de Wiki [aquí](Burndown-chart-Sprint-1)
 * Velocity chart: Ver artículo de Wiki [aquí](Velocity-chart-Sprint-1)
-* Value chart: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Evidencias-de-avance-semanal)
-* Release Burndown Chart: Ver artículo de Wiki [aquí](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Business-Value-Chart-Sprint-1)
-* Code Coverage Chart: Ver artículo de Wiki [aquí](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Code-Coverage-Chart-Sprint-1)
-* Retrospectiva: Ver detalles en artículo [aquí](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Retrospectiva-Sprint-1)
+* Value chart: Ver artículo de Wiki [aquí](Business-Value-Chart-Sprint-1)
+* Release Burndown Chart: Ver artículo de Wiki [aquí](Release-Burndown-Chart-Sprint-1)
+* Code Coverage Chart: Ver artículo de Wiki [aquí](Code-Coverage-Chart-Sprint-1)
+* Retrospectiva: Ver detalles en artículo [aquí](/Retrospectiva-Sprint-1)
 
 ### Historias de usuario detalladas del Sprint 2
 
