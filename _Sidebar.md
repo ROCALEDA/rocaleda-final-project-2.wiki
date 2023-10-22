@@ -13,6 +13,13 @@
 ----------
 #### Semana 2 - Cierre Sprint 1
 * [Entrega Semana 2](Entrega-semana-2)
+* [Evidencias de avance semanal](Evidencias-de-avance-semanal)
+    * [Burndown chart](Burndown-chart-Sprint-1)
+    * [Velocity chart](Velocity-chart-Sprint-1)
+    * [Value chart](Business-Value-Chart-Sprint-1)
+    * [Release Burndown Chart](Release-Burndown-Chart-Sprint-1)
+    * [Code Coverage Chart](Code-Coverage-Chart-Sprint-1)
+    * [Retrospectiva](Retrospectiva-Sprint-1)
 ----------
 #### Semana 3 - Sprint 2
 * [Entrega Semana 3](Entrega-semana-3)
