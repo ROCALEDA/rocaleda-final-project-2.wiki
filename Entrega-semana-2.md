@@ -35,7 +35,5 @@ Enlace: [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/b
 
 WIP
 
-Enlace:
-[Voicethread]() 
+Enlace: Voicethread
 
-https://uniandes.voicethread.com/share/24925211/
