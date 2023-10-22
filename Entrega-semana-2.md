@@ -13,7 +13,7 @@ Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_t
 * Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * Ejecución de pruebas: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas)
     * (Ejemplo) Desde el nuevo flujo de actions se disparan pruebas unitarias de rocaleda-fp-authentication-ms. Enlace: [Enlace Actions](https://github.com/ROCALEDA/rocaleda-fp-authentication-ms/actions)
-    * Se pueden ver las demás ejecución de pruebas en el CI en la pestaña Actions de los repositorios listados en la página de commits y pull requests
+    * Se pueden ver las demás ejecución de pruebas en el CI en la pestaña Actions de los repositorios listados en la página de [commits y pull requests](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Commits-realizados-y-Pull-requests)
 * Peer review: [Enlace](Peer-Review)
 * Revisión automática de código: No aplica. Por temas de tiempo y recursos para montar un servidor SonarQube público, se decide no monta revisión automática durante la ejecución del proyecto.
 
