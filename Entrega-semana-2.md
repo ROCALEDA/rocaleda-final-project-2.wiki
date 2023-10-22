@@ -1,5 +1,6 @@
 ## Contenidos Semana 2
-
+URL aplicación web: [Web](https://fp-web-service-mecna653na-uc.a.run.app/login)
+URL APK: [APK](https://expo.dev/accounts/danicastel/projects/Quire/builds/9465317e-243c-4336-ad5e-3fcb83ed1768)
 Documento de avance: 
 
 ## Prácticas de DevOps
