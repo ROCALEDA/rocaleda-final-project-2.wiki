@@ -9,10 +9,11 @@ Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_t
 ## Prácticas de DevOps
 
 * Commits y Pull Requests: [Enlace](Commits-realizados-y-Pull-requests)
-    * Nuevo recurso de Pull Requests en rocaleda-fp-authentication-ms: [Enlace Pull Requests](https://github.com/ROCALEDA/rocaleda-fp-authentication-ms/pulls?q=is%3Apr+is%3Aclosed)
+    * (Ejemplo) Nuevo recurso de Pull Requests en rocaleda-fp-authentication-ms: [Enlace Pull Requests](https://github.com/ROCALEDA/rocaleda-fp-authentication-ms/pulls?q=is%3Apr+is%3Aclosed)
 * Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * Ejecución de pruebas: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas)
-    * Desde el nuevo flujo de actions se disparan pruebas unitarias de rocaleda-fp-authentication-ms. Enlace: [Enlace Actions](https://github.com/ROCALEDA/rocaleda-fp-authentication-ms/actions)
+    * (Ejemplo) Desde el nuevo flujo de actions se disparan pruebas unitarias de rocaleda-fp-authentication-ms. Enlace: [Enlace Actions](https://github.com/ROCALEDA/rocaleda-fp-authentication-ms/actions)
+    * Se pueden ver las demás ejecución de pruebas en el CI en la pestaña Actions de los repositorios listados en la página de commits y pull requests
 * Peer review: [Enlace](Peer-Review)
 * Revisión automática de código: No aplica. Por temas de tiempo y recursos para montar un servidor SonarQube público, se decide no monta revisión automática durante la ejecución del proyecto.
 
