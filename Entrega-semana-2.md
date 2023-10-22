@@ -23,7 +23,7 @@ Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_t
 * Value chart: Ver artículo de Wiki [aquí](Business-Value-Chart-Sprint-1)
 * Release Burndown Chart: Ver artículo de Wiki [aquí](Release-Burndown-Chart-Sprint-1)
 * Code Coverage Chart: Ver artículo de Wiki [aquí](Code-Coverage-Chart-Sprint-1)
-* Retrospectiva: Ver detalles en artículo [aquí](/Retrospectiva-Sprint-1)
+* Retrospectiva: Ver detalles en artículo [aquí](Retrospectiva-Sprint-1)
 
 ### Historias de usuario detalladas del Sprint 2
 
