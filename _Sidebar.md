@@ -14,7 +14,7 @@
 * [Peer Review](Peer-Review)
 #### Semana 2 - Cierre Sprint 1
 * [Entrega Semana 2](Entrega-semana-2)
-* [Evidencias de avance semanal](Evidencias-de-avance-semanal)
+* Evidencias de avance semanal
     * [Burndown chart](Burndown-chart-Sprint-1)
     * [Velocity chart](Velocity-chart-Sprint-1)
     * [Value chart](Business-Value-Chart-Sprint-1)
