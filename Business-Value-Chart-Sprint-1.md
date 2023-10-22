@@ -1,4 +1,4 @@
-## Business Value Chart a Cierra de Sprint:  
+## Business Value Chart a Cierre de Sprint:  
 
 ![image](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/ef5e7bcf-fd99-4022-9447-dbf5e0cce2f2)
 
