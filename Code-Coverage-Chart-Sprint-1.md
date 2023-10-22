@@ -14,5 +14,5 @@ Se incluye también los comandos para poder generar el reporte desde otros entor
 
 Puede ver los enlaces a los documentos generados acá:
 
-* [Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/c_toros_uniandes_edu_co/ETZ5DHnBF_1Bkvp5Pp9xWIEBPzyI2xTFThOyDAzqSSs2Hg?e=gK7VpL)
+* [Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/c_toros_uniandes_edu_co/EQnen5o61pdLhF4t2G1pwawBO1ax4BFxTn6F40Jrgxeg2Q?e=0syU5b)
 * [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EV932QrD639Gp_9pzMG061cBSaaiQRpEmg4HC0HgVcc8bg?e=0mR9BQ)
