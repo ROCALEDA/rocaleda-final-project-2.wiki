@@ -7,4 +7,4 @@ Al tener al día el trabajo de la semana, se la la impresión de un disparo de l
 
 Se puede usar también el Velocity Chart generado por Jira, pero sólo cuando haya cierre de Sprints. No se considera un gráfico necesariamente superior al otro en términos de reporte.
 
-Enlace Jira: 
+Enlace Jira: No disponible hasta cierre de Sprint (media nocha segun programado en Jira)
