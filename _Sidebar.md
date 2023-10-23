@@ -8,7 +8,7 @@
 ----------
 #### Semana 1 - Sprint 1
 * [Entrega Semana 1](Semana-1-%5BSprint-1%5D)
-* [Evidencias de avance semanal](Evidencias-de-avance-semanal)
+* Evidencias de avance semanal
     * [Burndown chart](Evidencias-de-avance-semanal#burndown-chart)
     * [Velocity chart](Evidencias-de-avance-semanal#velocity-chart)
     * [Value chart](Evidencias-de-avance-semanal#value-chart)
