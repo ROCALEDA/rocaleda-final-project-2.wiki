@@ -1,18 +1,16 @@
-## Contenidos Semana 2
-
-URL aplicación web: [Web](https://fp-web-service-mecna653na-uc.a.run.app/login)
-
-URL APK: [APK](https://expo.dev/accounts/danicastel/projects/Quire/builds/9465317e-243c-4336-ad5e-3fcb83ed1768)
+## Contenidos Semana 3
 
 Documento de avance: 
 
 ## Prácticas de DevOps
 
+* CI/CD: No hay cambios en metodología. [Enlace](Integración-continua-y-despliegue-continuo)
+* Sprint backlog y asignaciones por integrante: Ver tablero Jira. Enlace a metodología: [Enlace](Sprint-backlog-y-asignaciones-por-integrante)
 * Commits y Pull Requests: [Enlace](Commits-realizados-y-Pull-requests)
 * Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * Ejecución de pruebas: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas)
 * Peer review: [Enlace](Peer-Review)
-* Revisión automática de código: No aplica. Por temas de tiempo y recursos para montar un servidor SonarQube público, se decide no monta revisión automática durante la ejecución del proyecto.
+* Revisión automática de código: No aplica.
 
 ### Evidencias de Cierre de Sprint
 
