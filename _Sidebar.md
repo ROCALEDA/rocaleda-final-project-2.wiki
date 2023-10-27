@@ -22,10 +22,18 @@
     * [Code Coverage Chart](Code-Coverage-Chart-Sprint-1)
     * [Retrospectiva](Retrospectiva-Sprint-1)
 ----------
-Próximamente
-----------
 #### Semana 3 - Sprint 2
 * [Entrega Semana 3](Entrega-semana-3)
+* Ambiente de trabajo DevOps
+    * [CI/CD](CI-CD-Semana-3)
+    * [Sprint backlog y asignaciones por integrante](Backlog-Semana-3)
+    * [Commits realizados y Pull requests](Commits-realizados-y-PRs-Semana-3)
+* Evidencias de avance semanal
+    * [Burndown chart](Burndown-chart-Semana-3)
+    * [Velocity chart](Velocity-chart-Semana-3)
+    * [Value chart](Business-Value-Chart-Semana-3)
+----------
+Próximamente
 ----------
 #### Semana 4 - Cierre Sprint 2
 * [Entrega Semana 4](Entrega-semana-4)
