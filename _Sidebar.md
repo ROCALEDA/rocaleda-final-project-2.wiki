@@ -21,7 +21,6 @@
     * [Release Burndown Chart](Release-Burndown-Chart-Sprint-1)
     * [Code Coverage Chart](Code-Coverage-Chart-Sprint-1)
     * [Retrospectiva](Retrospectiva-Sprint-1)
-----------
 #### Semana 3 - Sprint 2
 * [Entrega Semana 3](Entrega-semana-3)
 * Ambiente de trabajo DevOps
