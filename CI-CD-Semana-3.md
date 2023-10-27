@@ -4,6 +4,11 @@
 
 Enlace a pipelines ejecutados en la semana:
 
+* https://github.com/ROCALEDA/rocaleda-fp-app/actions
+* https://github.com/ROCALEDA/rocaleda-fp-web/actions
+* https://github.com/ROCALEDA/rocaleda-fp-candidates-ms/actions
+* https://github.com/ROCALEDA/rocaleda-fp-customers-ms/actions
+
 
 ### Despliegue continuo
 
