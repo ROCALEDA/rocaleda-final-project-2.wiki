@@ -17,5 +17,6 @@ Para encontrar la documentación de reporte de Avance del proyecto correspondien
 
 ## Avances del proyecto
 
-1. [Semana 1 - Sprint 1](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Semana-1-%5BSprint-1%5D)
-2. [Semana 2 - Sprint 1 cierre](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Entrega-semana-2)
+1. [Semana 1 - Sprint 1](Semana-1-%5BSprint-1%5D)
+2. [Semana 2 - Sprint 1 cierre](Entrega-semana-2)
+2. [Semana 3 - Sprint 2 Arranque](Entrega-semana-3)
