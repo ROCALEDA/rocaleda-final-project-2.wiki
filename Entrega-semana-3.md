@@ -4,12 +4,12 @@ Documento de avance:
 
 ## Prácticas de DevOps
 
-* CI/CD: No hay cambios en metodología. [Enlace](Integración-continua-y-despliegue-continuo)
-* Sprint backlog y asignaciones por integrante: Ver tablero Jira. Enlace a metodología: [Enlace](Sprint-backlog-y-asignaciones-por-integrante)
-* Commits y Pull Requests: [Enlace](Commits-realizados-y-Pull-requests)
-* Flujo de trabajo y estrategia de versionamiento: [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
-* Ejecución de pruebas: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas)
-* Peer review: [Enlace](Peer-Review)
+* CI/CD: Evidencias de la semana [acá](CI-CD-Semana-3)
+* Sprint backlog y asignaciones por integrante: Registros de evidencias [acá](Backlog-Semana-3)
+* Commits y Pull Requests: Registro de repositorios trabajados [acá](Commits-realizados-y-PRs-Semana-3)
+* Flujo de trabajo y estrategia de versionamiento: Flujo de trabajo no cambia. Referencia: [Enlace](Flujo-de-trabajo-y-estrategia-de-versionamiento)
+* Ejecución de pruebas: Se mantienen prácticas definidas. Ver pipelines de integración continua asociados a commits de la semana. Referencia: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas)
+* Peer review: Se mantiene metodología: [Enlace](Peer-Review)
 * Revisión automática de código: No aplica.
 
 ### Evidencias de Cierre de Sprint
