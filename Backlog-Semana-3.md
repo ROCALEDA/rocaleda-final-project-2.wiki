@@ -4,7 +4,8 @@
 
 Se comparte pantallazo de estado de Backlog para Sprint 2 al cierre de la semana:
 
-![Estado Jira Sprint 2 Backlog cierre de la semana](a)
+![Estado Jira Sprint 2 Backlog cierre de la semana](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/a0c030c4-7f1c-4d5a-98f4-30fc655b895b)
+
 
 ### Asignación por integrante
 
