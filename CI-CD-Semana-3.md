@@ -12,7 +12,7 @@ Enlace a pipelines ejecutados en la semana:
 
 ### Despliegue continuo
 
-Adicional a los merges de develop a main, se tienen trazas de despliegues hechos con Cloud Build:
+Adicional a los merges de develop a main, se tienen trazas de despliegues hechos con Cloud Build esta semana (24 al 29 de Octubre):
 
 ![Pantallazado Cloud Build Domingo 29 Octubre](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/637a2130-7d1f-4768-bcbb-730f29c60f7d)
 
