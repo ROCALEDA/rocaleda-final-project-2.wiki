@@ -31,11 +31,17 @@
     * [Burndown chart](Burndown-chart-Semana-3)
     * [Velocity chart](Velocity-chart-Semana-3)
     * [Value chart](Business-Value-Chart-Semana-3)
-----------
-Próximamente
-----------
 #### Semana 4 - Cierre Sprint 2
 * [Entrega Semana 4](Entrega-semana-4)
+* Evidencias de avance semanal
+    * [Burndown chart](Burndown-chart-Sprint-2)
+    * [Velocity chart](Velocity-chart-Sprint-2)
+    * [Value chart](Business-Value-Chart-Sprint-2)
+    * [Release Burndown Chart](Release-Burndown-Chart-Sprint-2)
+    * [Code Coverage Chart](Code-Coverage-Chart-Sprint-2)
+    * [Retrospectiva](Retrospectiva-Sprint-2)
+----------
+Próximamente
 ----------
 #### Semana 5 - Sprint 3
 * [Entrega Semana 5](Entrega-semana-5)
