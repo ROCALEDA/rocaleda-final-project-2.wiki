@@ -9,10 +9,10 @@ Documento de avance: PDF
 ## Prácticas de DevOps
 
 * Commits y Pull Requests: Para ubicar los commits y los Pull Requests, leer el documento de Wiki [aquí](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Commits-realizados-y-Pull-requests).
-    * (Nuevo) Nuevo recurso de Pull Requests en rocaleda-fp-orchestrator-ms: [Enlace Pull Requests](https://github.com/ROCALEDA/rocaleda-fp-orchestrator-ms/pulls?q=is%3Apr+is%3Aclosed)
+    * (Nuevo) Nuevo recurso de Pull Requests en _rocaleda-fp-orchestrator-ms_: [Enlace Pull Requests](https://github.com/ROCALEDA/rocaleda-fp-orchestrator-ms/pulls?q=is%3Apr+is%3Aclosed)
 * Flujo de trabajo y estrategia de versionamiento: Flujo de trabajo no cambia. Referencia: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento).
 * Ejecución de pruebas: Se mantienen prácticas definidas. Ver pipelines de integración continúa asociados a commits de la semana. Referencia: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas).
-    * (Nuevo) Desde el nuevo flujo de actions se disparan pruebas unitarias de rocaleda-fp-orchestrator-ms. Enlace: [Enlace Actions](https://github.com/ROCALEDA/rocaleda-fp-orchestrator-ms/actions)
+    * (Nuevo) Desde el nuevo flujo de actions se disparan pruebas unitarias de _rocaleda-fp-orchestrator-ms_. Enlace: [Enlace Actions](https://github.com/ROCALEDA/rocaleda-fp-orchestrator-ms/actions)
 * Peer review: Se mantiene metodología: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Peer-Review).
 * Revisión automática de código: No aplica.
 
