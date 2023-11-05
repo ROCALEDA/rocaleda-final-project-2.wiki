@@ -1,4 +1,4 @@
-## Velocity Chart:  
+## Velocity Chart del Sprint 2:  
  
 ![Velocity Time Chart - Sprint 2](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/714771d4-ec8c-42ac-8f89-2f0c1baefe74)
 
