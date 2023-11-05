@@ -1,4 +1,4 @@
-## Release Burndown a cierre de Sprint 1:  
+## Release Burndown a cierre de Sprint 2:  
 
 ![Release Burndown por Sprint - Arranque Sprint 3](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/58a5ab1a-8703-40c2-a548-26ce0ab57935)
 
