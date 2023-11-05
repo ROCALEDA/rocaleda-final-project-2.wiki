@@ -4,7 +4,7 @@ El reporte trae 3 hojas, una por cada entorno definido en Arquitectura: Backend 
 
 ![Pestañas Excel](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/006d3965-6f3f-4450-92a7-ba6658459d8b)
 
-El reporte general incluye el nombre del repositorio que contiene el código del componente, el porcentaje de líneas cubiertas con pruebas, y un enlace del último pipeline ejecutado con integración continua donde puede ver el reporte generado en detalle por la herramienta asociada. También, las instrucciones para navegar a dichos reportes, debido a que GitHub Actions no maneja URLs que permitan llegar a ese detalle inmediatamente.
+El reporte general incluye el nombre del repositorio que contiene el código del componente, el porcentaje de líneas cubiertas con pruebas, un enlace del último pipeline ejecutado con integración continua donde puede ver el reporte generado en detalle por la herramienta asociada, y una columna de observaciones que el equipo de desarrollo consideran importantes tener presentes. También, las instrucciones para navegar a dichos reportes, debido a que GitHub Actions no maneja URLs que permitan llegar a ese detalle inmediatamente.
 
 ![Ejemplo tablero coverage Sprint 2](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/6dc44abb-a070-4bb0-af70-1fbaf134623f)
 
@@ -14,5 +14,5 @@ Se incluye también los comandos para poder generar el reporte desde otros entor
 
 Puede ver los enlaces a los documentos generados acá:
 
-* [Excel](--Pendiente)
-* [PDF](--Pendiente)
+* [Excel](https://uniandes-my.sharepoint.com/:x:/g/personal/c_toros_uniandes_edu_co/EdQAET2aMudKkPLoN70Pm8YB4qsWwUOKwZCIRGjuWs8XUg?e=QC6el0)
+* [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EZs0k6Hfi-pEjJgZNTVY0O0BoHWQURNg-uqSfCL0yniLQw?e=ni5Bvs)
