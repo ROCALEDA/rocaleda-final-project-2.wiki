@@ -1,9 +1,7 @@
 ## Velocity Chart:  
  
-![image](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/cf924709-876f-4d9f-8618-1c768b6f45fd)
- 
-Al tener al día el trabajo de la semana, se da la impresión de un disparo de la velocidad. No se esperaban estos cambios drásticos en velocidad, aunque en términos de Sprint cerrado se puede decir que la velocidad fue la esperada. Se llega a los 36 puntos planeados para el Sprint.
+![Velocity Time Chart - Sprint 2](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/714771d4-ec8c-42ac-8f89-2f0c1baefe74)
 
-Se puede usar también el Velocity Chart generado por Jira, pero sólo cuando haya cierre de Sprints. No se considera un gráfico necesariamente superior al presente en este documento en términos de claridad.
+Nuevamente, aunque pareciera haber un pico de "productividad", en términos del Sprint en su totalidad la velocidad fue la esperada. De hecho la mayoría de trabajo se terminó el día Sabado, como se puede ver en el burndown. Más detalles en la [página](wiki/Burndown-chart-Sprint-2) respectiva.
 
-Enlace Jira: No disponible hasta cierre de Sprint (media nocha segun programado en Jira)
+Aunque se llega a los 33 puntos planeados, algunos integrantes del equipo sintieron que se hizo aun más trabajo que en el Sprint pasado, de 36 puntos. Es normal no tener ni la velocidad real ni una estimación bien balanceada en los primeros Sprints de un proyecto, aun con un equipo con experiencia trabajando grupalmente, después de todo son técnicas de _estimación_. Además, era claro para el equipo que había unas metas que cumplir en el Sprint, por lo que mediante la dedicación completa del tiempo de trabajo estimado se llegó a la meta a tiempo.
