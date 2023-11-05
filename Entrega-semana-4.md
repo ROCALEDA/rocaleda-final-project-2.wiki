@@ -2,9 +2,9 @@
 
 URL aplicación web: [Web](https://fp-web-service-mecna653na-uc.a.run.app/login)
 
-URL APK: [APK]()
+URL APK: [APK](https://expo.dev/accounts/danicastel/projects/Quire/builds/705afb12-ee00-4de1-8484-fa8b23351d71)
 
-Documento de avance: PDF
+Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EYgApdnp4itMmqvIFazkrRQBPcK7WfIlT67e8EPBbjhPYQ?e=Qsvjyk)
 
 ## Prácticas de DevOps
 
