@@ -11,9 +11,11 @@ El reporte general incluye en cada fila:
 * Enlace del último pipeline ejecutado con integración continua donde puede ver el reporte generado en detalle por la herramienta asociada (normalmente asociado a Release
 * Una columna de observaciones que el equipo de desarrollo consideran importantes tener presentes.
 
+![Ejemplo tablero coverage Sprint 2](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/6dc44abb-a070-4bb0-af70-1fbaf134623f)
+
 También, se agregan instrucciones para navegar a dichos reportes, debido a que GitHub Actions no maneja URLs que permitan llegar a ese detalle inmediatamente.
 
-![Ejemplo tablero coverage Sprint 2](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/6dc44abb-a070-4bb0-af70-1fbaf134623f)
+![Ejemplo instrucciones acceso a GitHub actions app móvil](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/bea115eb-d129-40d1-ad63-8e3ce9b1cba7)
 
 Se incluye también los comandos para poder generar el reporte desde otros entornos.
 
