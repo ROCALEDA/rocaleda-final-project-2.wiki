@@ -40,5 +40,5 @@ Se comprime vista de historias en Jira Board para observar con mayor facilidad e
 
 ### Video con evidencias
 
-Enlace: [VoiceThread]()
+Enlace: [VoiceThread](https://uniandes.voicethread.com/myvoice/thread/25335087)
 
