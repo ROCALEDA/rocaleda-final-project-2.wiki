@@ -26,5 +26,5 @@ Enlace: [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/b
 
 ### Video con evidencias
 
-Enlace: [Voicethread](https://uniandes.voicethread.com/share/25191110/ )
+Enlace: [Voicethread] ()
 
