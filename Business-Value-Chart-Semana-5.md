@@ -1,4 +1,4 @@
-## Business Value Chart a Cierre de Sprint:  
+## Business Value Chart a Cierre Semana 5:  
 
 ![Business Value Chart Semana 5](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/2845d71b-b9ea-4215-bf93-8e9ca527a3ea)
 
