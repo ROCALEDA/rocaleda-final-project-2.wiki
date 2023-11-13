@@ -1,7 +1,8 @@
 ## Velocity Chart:  
  
 
-![Velocity chart Semana 5](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/1df7ccb1-d8fe-4d4f-be80-42d468cf7af0)
+![Velocity chart Semana 5](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/2cb34cf8-b66a-46fd-b883-0d5d557802e6)
+
 
 Se detecta una velocidad por debajo de lo planeado, que está 1 PHU por encima del burndown ideal (4 PHUs bajo el ideal). Ver la sección respectiva de la semana.
 
