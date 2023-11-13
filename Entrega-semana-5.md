@@ -1,6 +1,6 @@
 ## Contenidos Semana 5
 
-Documento de avance: [Enlace PDF] ()
+Documento de avance: [Enlace PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EZba-oHisdBNmWOChl9ZVQUBsCheGZu-xkuBBIxdeUDNIQ?e=N6QA4H)
 
 ## Prácticas de DevOps
 
@@ -26,5 +26,5 @@ Enlace: [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/b
 
 ### Video con evidencias
 
-Enlace: [Voicethread] ()
+Enlace: [Voicethread] (https://uniandes.voicethread.com/share/25388978/)
 
