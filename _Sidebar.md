@@ -53,7 +53,7 @@
     * [Velocity chart](Velocity-chart-Semana-5)
     * [Value chart](Business-Value-Chart-Semana-5)
 #### Semana 6 - Sprint 3
-* [Entrega Semana 5](Entrega-semana-5)
+* [Entrega Semana 6](Entrega-semana-6)
 * Ambiente de trabajo DevOps
     * [CI/CD](CI-CD-Semana-6)
     * [Sprint backlog y asignaciones por integrante](Backlog-Semana-6)
