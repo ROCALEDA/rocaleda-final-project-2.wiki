@@ -1,6 +1,6 @@
 ## Contenidos Semana 5
 
-Documento de avance: [Enlace PDF](  )
+Documento de avance: [Enlace PDF] (  )
 
 ## Prácticas de DevOps
 
