@@ -21,6 +21,7 @@
     * [Release Burndown Chart](Release-Burndown-Chart-Sprint-1)
     * [Code Coverage Chart](Code-Coverage-Chart-Sprint-1)
     * [Retrospectiva](Retrospectiva-Sprint-1)
+----------
 #### Semana 3 - Sprint 2
 * [Entrega Semana 3](Entrega-semana-3)
 * Ambiente de trabajo DevOps
@@ -40,6 +41,7 @@
     * [Release Burndown Chart](Release-Burndown-Chart-Sprint-2)
     * [Code Coverage Chart](Code-Coverage-Chart-Sprint-2)
     * [Retrospectiva](Retrospectiva-Sprint-2)
+----------
 #### Semana 5 - Sprint 3
 * [Entrega Semana 5](Entrega-semana-5)
 * Ambiente de trabajo DevOps
@@ -50,11 +52,18 @@
     * [Burndown chart](Burndown-chart-Semana-5)
     * [Velocity chart](Velocity-chart-Semana-5)
     * [Value chart](Business-Value-Chart-Semana-5)
+#### Semana 6 - Sprint 3
+* [Entrega Semana 5](Entrega-semana-5)
+* Ambiente de trabajo DevOps
+    * [CI/CD](CI-CD-Semana-6)
+    * [Sprint backlog y asignaciones por integrante](Backlog-Semana-6)
+    * [Commits realizados y Pull requests](Commits-realizados-y-PRs-Semana-6)
+* Evidencias de avance semanal
+    * [Burndown chart](Burndown-chart-Semana-6)
+    * [Velocity chart](Velocity-chart-Semana-6)
+    * [Value chart](Business-Value-Chart-Semana-6)
 ----------
 Próximamente
-----------
-#### Semana 6 - Sprint 3
-* [Entrega Semana 6](Entrega-semana-6)
 ----------
 #### Semana 7 - Cierre Sprint 3
 * [Entrega Semana 7](Entrega-semana-7)
