@@ -13,8 +13,7 @@ Enlace a pipelines ejecutados en la semana:
 
 Adicional a los merges de develop a main, se tienen trazas de despliegues hechos con Cloud Build esta semana (13 al 19 de Noviembre):
 
-![Pantallazo Cloud Build Domingo 19 Noviembre] ()
-
+![Pantallazo Cloud Build Domingo 19 Noviembre](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/53f22605-7e86-4dc5-bb36-66b2c0832cbb)
 
 ### Referencia metodología
 
