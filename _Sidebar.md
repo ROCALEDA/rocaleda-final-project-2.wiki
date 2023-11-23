@@ -62,11 +62,17 @@
     * [Burndown chart](Burndown-chart-Semana-6)
     * [Velocity chart](Velocity-chart-Semana-6)
     * [Value chart](Business-Value-Chart-Semana-6)
-----------
-Próximamente
-----------
 #### Semana 7 - Cierre Sprint 3
 * [Entrega Semana 7](Entrega-semana-7)
+* Evidencias de avance semanal
+    * [Burndown chart](Burndown-chart-Sprint-3)
+    * [Velocity chart](Velocity-chart-Sprint-3)
+    * [Value chart](Business-Value-Chart-Sprint-3)
+    * [Release Burndown Chart](Release-Burndown-Chart-Sprint-3)
+    * [Code Coverage Chart](Code-Coverage-Chart-Sprint-3)
+    * [Retrospectiva](Retrospectiva-Sprint-3)
+----------
+Próximamente
 ----------
 #### Semana 8 - Final de Proyecto
 * [Entrega Semana 8](Entrega-semana-8)
