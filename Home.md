@@ -23,3 +23,4 @@ Para encontrar la documentación de reporte de Avance del proyecto correspondien
 4. [Semana 4 - Sprint 2 cierre](Entrega-semana-4)
 5. [Semana 5 - Sprint 3 Arranque](Entrega-semana-5)
 6. [Semana 6 - Sprint 3 Avance](Entrega-semana-6)
+7. [Semana 7 - Sprint 3 Cierre](Entrega-semana-7)
