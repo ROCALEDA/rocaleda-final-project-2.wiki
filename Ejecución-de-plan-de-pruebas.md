@@ -26,3 +26,7 @@ También, a pesar de que aún no se ha hecho foco sobre las pruebas unitarias en
 
 ![image](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/17169037/9c51c930-6c59-4208-811b-29dabf7a0588)
 
+## Pruebas de accesibilidad
+
+
+## Pruebas de Extremo a Extremo
