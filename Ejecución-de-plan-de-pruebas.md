@@ -26,7 +26,25 @@ También, a pesar de que aún no se ha hecho foco sobre las pruebas unitarias en
 
 ![image](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/17169037/9c51c930-6c59-4208-811b-29dabf7a0588)
 
-## Pruebas de accesibilidad
+## Pruebas de accesibilidad Web
 
+Usando la extensión de Axe DevTools para Chrome, versión Free Trial (https://www.deque.com/axe/devtools/chrome-browser-extension/). Se procede a obtener un cálculo de issues de accesibilidad. Mediante el mismo se verifica la aplicación correcta de tags de accesibilidad, como .... Luego de corregir los defectos de este tipo, se relanza la herramienta y se general el siguiente reporte, por cada pantalla generada para la aplicación web. Enlace: `[PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EW-BFFX8ONdMqfOLRbsvbLoBSnTFNYkrvgOLvWmRyc7-5Q?e=Hgjdod)`
 
 ## Pruebas de Extremo a Extremo
+
+Se decide usar como herramienta para pruebas automatizadas de Extremo a Extremo a Cypress (v13.3.0 a la fecha de edición de esta página Wiki). Se arman scripts para cubrir flujos por cada historia de usuario para la aplicación móvil, y se genera un documento de reporte que reune las evidencias de ejecución exitosa de las mismas. Enlace al documento: WIP
+
+Las historias/funcionalidades cubiertas son las siguientes:
+
+[FPM-65](https://rocaleda.atlassian.net/browse/FPM-65) Crear formulario de registro de usuario candidato
+[FPM-69](https://rocaleda.atlassian.net/browse/FPM-69) Crear formulario de registro de cliente
+[FPM-90](https://rocaleda.atlassian.net/browse/FPM-90) Crear formulario de login
+[FPM-71](https://rocaleda.atlassian.net/browse/FPM-71) Crear formulario de creación de proyecto
+[FPM-79](https://rocaleda.atlassian.net/browse/FPM-79) Crear vista de listado de candidatos con filtros
+[FPM-94](https://rocaleda.atlassian.net/browse/FPM-94) Crear vista de listado de proyectos dado un cliente
+[FPM-85](https://rocaleda.atlassian.net/browse/FPM-85) Crear vista web para selección de candidato a asignar a un equipo
+[FPM-74](https://rocaleda.atlassian.net/browse/FPM-74) Crear formulario de evaluación de desempeño de candidato
+[FPM-76](https://rocaleda.atlassian.net/browse/FPM-76) Crear vista de listado de entrevistas agendadas
+[FPM-88](https://rocaleda.atlassian.net/browse/FPM-88) Crear página de lista de entrevistas y sus resultados
+[FPM-81](https://rocaleda.atlassian.net/browse/FPM-81) Crear formulario de registro de resultado de prueba técnica
+
