@@ -5,6 +5,7 @@
 * [Flujo de trabajo y Estrategia de versionamiento](Flujo-de-trabajo-y-estrategia-de-versionamiento)
 * [Ejecución de plan de pruebas](Ejecución-de-plan-de-pruebas)
 * [Peer Review](Peer-Review)
+* [Manuales de usuario](Manuales-de-Usuario)
 ----------
 #### Semana 1 - Sprint 1
 * [Entrega Semana 1](Semana-1-%5BSprint-1%5D)
