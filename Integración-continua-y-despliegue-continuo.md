@@ -24,7 +24,9 @@ Y por último, se despliega una nueva versión del servicio en GCP App Engine
 
 ![image](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/17169037/3b350cc2-c3d8-40a6-afe7-a7c3c380fd7a)
 
+# Manuales de despliegue
 
+Para entender el proceso de configuración de entornos de infraestructura en nube realizado para llevar a cabo lo anterior, puede consultar la Documentación Técnica que se encuentra disponible en el siguiente `[Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EdCnEDcuGjZOqHLNPUSZxDkBqFNNMZYRJRqE2BKx-_dihw?e=uIfWue)`.
 
 
  
