@@ -4,7 +4,7 @@ URL aplicación web: [Web](https://fp-web-service-mecna653na-uc.a.run.app/login)
 
 URL APK: [APK] (WIP)
 
-Documento de avance: [PDF] ()
+Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EVIWxpDd_zZDibyCCv_CZUwBnwVEzDardwHrB2Bbii3nIQ?e=bJL9xH)
 
 ## Prácticas de DevOps
 
@@ -25,9 +25,14 @@ Documento de avance: [PDF] ()
 * Code Coverage Chart: Ver artículo de Wiki [aquí](Code-Coverage-Chart-Sprint-3)
 * Retrospectiva: Ver detalles en artículo [aquí](Retrospectiva-Sprint-3)
 
-### Historias de usuario detalladas del Sprint 3
+### Documentación de producto final
 
-Ver información en Backlog Jira: [Enlace](https://rocaleda.atlassian.net/jira/software/projects/FPM/boards/1/backlog?epics=visible)
+Se genera nueva documentación, basándose en los documentos originalmente entregados durante cierre de etapa de planeación (Proyecto Final 1). 
+
+* Documentación técnica del producto: [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EdCnEDcuGjZOqHLNPUSZxDkBqFNNMZYRJRqE2BKx-_dihw?e=XnOt2l) 
+* Instructivo de usuario para el uso del producto
+    * Manual aplicación Web: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EVdxod3fj1dKhYcM6baecAEBnXnWMELeWqKQi8lC-1oOMA?e=oKgKzp) 
+    * Manual aplicación Móvil: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/ETXXaDUKjM5CqyW0dHInYqYBd9gqxyT_763tuBm_hqpuQw?e=e5KmsS)
 
 ### Tablero del Proyecto
 
