@@ -31,8 +31,7 @@ Ver información en Backlog Jira: [Enlace](https://rocaleda.atlassian.net/jira/s
 
 ### Tablero del Proyecto
 
-![Pantallazo Tablero Jira - Cierre Sprint 2]  (https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/4ec0c76c-3a67-46bf-9f95-371530eb44a5)
-
+![Pantallazo Tablero Jira - Cierre Sprint 3](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/1b68bdf4-379f-466a-891e-2c1045fde60d)
 
 [Jira Board](https://rocaleda.atlassian.net/jira/software/projects/FPM/boards/1)
 
