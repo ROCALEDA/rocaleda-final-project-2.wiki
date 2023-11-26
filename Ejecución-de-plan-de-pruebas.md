@@ -35,7 +35,7 @@ Usando la extensión de Axe DevTools para Chrome, versión Free Trial (Enlace: [
 ![Ejemplo de imagen del reporte - Después](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/e62c6232-efbb-473b-a53f-cf87cf47f499)
 
 
-## Pruebas de Extremo a Extremo
+## Pruebas de Extremo a Extremo Web
 
 Se decide usar como herramienta para pruebas automatizadas de Extremo a Extremo a Cypress (v13.3.0 a la fecha de edición de esta página Wiki). Se arman scripts para cubrir flujos por cada historia de usuario para la aplicación móvil, y se genera un documento de reporte que reune las evidencias de ejecución exitosa de las mismas. Enlace al documento: WIP
 
