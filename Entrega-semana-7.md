@@ -11,8 +11,8 @@ Documento de avance: [PDF] ()
 * Commits y Pull Requests: Para ubicar los commits y los Pull Requests, leer el documento de Wiki [aquí](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Commits-realizados-y-Pull-requests).
 * Flujo de trabajo y estrategia de versionamiento: Flujo de trabajo no cambia. Referencia: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Flujo-de-trabajo-y-estrategia-de-versionamiento).
 * Ejecución de pruebas: Se mantienen prácticas definidas. Adicional, se agregan pruebas extremo a extremo con Cypress en aplicación Web, más pruebas de accesibilidad básicas con Axe DevTools. No olvidar Ver pipelines de integración continúa asociados a commits de la semana. Detalles completos en: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas).
-    * __(Nuevo)__ Pruebas de accesibilidad mediante Axe DevTools. Detalles: [Wiki](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas#pruebas-de-accesibilidad)
-    * __(Nuevo)__ Set de pruebas extremo a extremo en Cypress para aplicación web. Detalles: [Wiki](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Ejecuci%C3%B3n-de-plan-de-pruebas#pruebas-de-extremo-a-extremo)
+    * __(Nuevo)__ Pruebas de accesibilidad mediante Axe DevTools. Detalles: [Wiki](Ejecución-de-plan-de-pruebas#pruebas-de-accesibilidad-web)
+    * __(Nuevo)__ Set de pruebas extremo a extremo en Cypress para aplicación web. Detalles: [Wiki](Ejecuci%C3%B3n-de-plan-de-pruebas#pruebas-de-extremo-a-extremo-web)
 * Peer review: Se mantiene metodología: [Enlace](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Peer-Review).
 * Revisión automática de código: No aplica.
 
