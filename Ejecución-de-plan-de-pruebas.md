@@ -28,7 +28,7 @@ También, a pesar de que aún no se ha hecho foco sobre las pruebas unitarias en
 
 ## Pruebas de accesibilidad Web
 
-Usando la extensión de Axe DevTools para Chrome, versión Free Trial (Enlace: [axe Chrome Browser Extension for Accessibility Testing](https://www.deque.com/axe/devtools/chrome-browser-extension/)). Se procede a obtener un cálculo de issues de accesibilidad. Mediante el mismo se verifica la aplicación correcta de tags de accesibilidad, como .... Luego de corregir los defectos de este tipo, se relanza la herramienta y se general el siguiente reporte, por cada pantalla generada para la aplicación web. Enlace: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EW-BFFX8ONdMqfOLRbsvbLoBSnTFNYkrvgOLvWmRyc7-5Q?e=Hgjdod)
+Usando la extensión de Axe DevTools para Chrome, versión Free Trial (Enlace: [axe Chrome Browser Extension for Accessibility Testing](https://www.deque.com/axe/devtools/chrome-browser-extension/)). Se procede a obtener un cálculo de issues de accesibilidad. Mediante el mismo se verifica la aplicación correcta de tags de accesibilidad, como .... Luego de corregir los defectos de este tipo, se relanza la herramienta y se general el siguiente reporte, por cada pantalla generada para la aplicación web. Enlace: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EfYZYdeSGOtIpQmVNyEt330BI5JFTzFyv2a8S_BiFtSNew?e=o96LtX)
 
 ![Ejemplo de imagen del reporte - Antes](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/1fcc608d-423a-4306-88db-cc0dee5d2996)
 
