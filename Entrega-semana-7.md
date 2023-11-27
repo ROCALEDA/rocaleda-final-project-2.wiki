@@ -42,5 +42,5 @@ Se genera nueva documentación, basándose en los documentos originalmente entre
 
 ### Video con evidencias
 
-Enlace: [VoiceThread] (WIP)
+Enlace: [VoiceThread]([WIP](https://uniandes.voicethread.com/share/25510471/))
 
