@@ -44,6 +44,10 @@ Se decide usar como herramienta para pruebas automatizadas de Extremo a Extremo 
 
 Enlace al documento: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/Ear0SSzI1UxEhxTy503m3BwBRT1Ixe5pWoKebPcLjTvxEw?e=BQBHF7)
 
+Enlace a ubicación con proyecto Cypress: [GitHub](https://github.com/ROCALEDA/rocaleda-fp-web/tree/main/cypress)
+
+Recuerde que puede usar o `npm run e2e` o `npx cypress open` desde la raíz de la aplicación web para correr las pruebas en modo interactivo.
+
 Las historias/funcionalidades cubiertas son las siguientes:
 
 * [FPM-65](https://rocaleda.atlassian.net/browse/FPM-65) Crear formulario de registro de usuario candidato
@@ -58,4 +62,4 @@ Las historias/funcionalidades cubiertas son las siguientes:
 * [FPM-88](https://rocaleda.atlassian.net/browse/FPM-88) Crear página de lista de entrevistas y sus resultados
 * [FPM-81](https://rocaleda.atlassian.net/browse/FPM-81) Crear formulario de registro de resultado de prueba técnica
 
-Hay que resaltar que a veces por cambios repentinos en Cypress, las pruebas pueden a comenzar a presentar problemas inesperados. Procure ejecutar las pruebas con la versión indicada de Cypress previamente.
+Hay que resaltar que a veces por cambios repentinos en Cypress, las pruebas pueden a comenzar a presentar problemas inesperados. Y en casos extremos, Cypress puede moverse más rápido de lo que se persiste la data en base de datos en pasos de fixtures (con hooks como `before`), por lo que puede requerir de volver a disparar una prueba. Es decir, hay brittleness en pruebas que cambian estado del sistema. Para evitar sorpresas mayores, procure ejecutar las pruebas con la versión indicada de Cypress previamente.
