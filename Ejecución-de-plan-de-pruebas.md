@@ -37,7 +37,7 @@ Usando la extensión de Axe DevTools para Chrome, versión Free Trial (Enlace: [
 
 ## Pruebas de Extremo a Extremo Web
 
-Se decide usar como herramienta para pruebas automatizadas de Extremo a Extremo a Cypress (v13.3.0 a la fecha de edición de esta página Wiki). Se arman scripts para cubrir flujos por cada historia de usuario para la aplicación móvil, y se genera un documento de reporte que reune las evidencias de ejecución exitosa de las mismas. Enlace al documento: WIP
+Se decide usar como herramienta para pruebas automatizadas de Extremo a Extremo a Cypress (v13.5.0 a la fecha de edición de esta página Wiki). Se arman scripts para cubrir flujos por cada historia de usuario para la aplicación móvil, y se genera un documento de reporte que reune las evidencias de ejecución exitosa de las mismas. Enlace al documento: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/Ear0SSzI1UxEhxTy503m3BwBRT1Ixe5pWoKebPcLjTvxEw?e=BQBHF7)
 
 Las historias/funcionalidades cubiertas son las siguientes:
 
@@ -53,3 +53,4 @@ Las historias/funcionalidades cubiertas son las siguientes:
 * [FPM-88](https://rocaleda.atlassian.net/browse/FPM-88) Crear página de lista de entrevistas y sus resultados
 * [FPM-81](https://rocaleda.atlassian.net/browse/FPM-81) Crear formulario de registro de resultado de prueba técnica
 
+Hay que resaltar que a veces por cambios repentinos en Cypress, las pruebas pueden a comenzar a presentar problemas inesperados. Procure ejecutar las pruebas con la versión indicada de Cypress previamente.
