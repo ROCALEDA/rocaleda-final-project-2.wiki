@@ -4,7 +4,7 @@ URL aplicación web: [Web](https://fp-web-service-mecna653na-uc.a.run.app/login)
 
 URL APK: [APK](https://expo.dev/accounts/danicastel/projects/Quire/builds/6644977e-e1f6-49fe-9da9-f34e813243e6)
 
-Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EVIWxpDd_zZDibyCCv_CZUwBnwVEzDardwHrB2Bbii3nIQ?e=bJL9xH)
+Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EVIWxpDd_zZDibyCCv_CZUwBnwVEzDardwHrB2Bbii3nIQ?e=MTpQIn)
 
 ## Prácticas de DevOps
 
@@ -42,5 +42,5 @@ Se genera nueva documentación, basándose en los documentos originalmente entre
 
 ### Video con evidencias
 
-Enlace: [VoiceThread]([WIP](https://uniandes.voicethread.com/share/25510471/))
+Enlace: [VoiceThread](https://uniandes.voicethread.com/share/25510471/)
 
