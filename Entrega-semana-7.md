@@ -29,7 +29,7 @@ Documento de avance: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_t
 
 Se genera nueva documentación, basándose en los documentos originalmente entregados durante cierre de etapa de planeación (Proyecto Final 1). 
 
-* Documentación técnica del producto: [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/ES1w3meWhZlDiZHGh-KDxNIBhZ895auMDqoSJjR1vQj4wA?e=eLk9zX) 
+* Documentación técnica del producto: [Enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/ES1w3meWhZlDiZHGh-KDxNIBhZ895auMDqoSJjR1vQj4wA?e=tCkWmv) 
 * Instructivo de usuario para el uso del producto
     * Manual aplicación Web: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EVdxod3fj1dKhYcM6baecAEBnXnWMELeWqKQi8lC-1oOMA?e=oKgKzp) 
     * Manual aplicación Móvil: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/ETXXaDUKjM5CqyW0dHInYqYBd9gqxyT_763tuBm_hqpuQw?e=e5KmsS)
