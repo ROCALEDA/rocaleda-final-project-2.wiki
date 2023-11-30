@@ -12,3 +12,4 @@ Se realiza cierre del Sprint en Jira, lo cual cierra también el tablero de trab
 
 WIP
 
+Detalles del contenido del video los puede ver en la página de la [Wiki](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Video-De-Cierre) correspondiente.
