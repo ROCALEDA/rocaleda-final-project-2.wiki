@@ -77,4 +77,5 @@ Próximamente
 ----------
 #### Semana 8 - Final de Proyecto
 * [Entrega Semana 8](Entrega-semana-8)
+* [Video de cierre](Video-De-Cierre)
 ----------
