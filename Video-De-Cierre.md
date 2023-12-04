@@ -9,4 +9,4 @@ Se recopila la experiencia vivida en el Proyecto Integrador de la maestría, inc
 
 El video completo lo pueden encontrar a continuación:
 
-Enlace: [VoiceThread](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EQ0UJf5YwahIvkuOW0FVm_EBoDNA0tTAgIdCvQX_E78Qeg?e=AgokTw)
+Enlace: [VoiceThread](https://uniandes.voicethread.com/share/25556109/)
