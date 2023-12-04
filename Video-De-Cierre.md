@@ -1,6 +1,6 @@
 ## Video de cierre - Proyecto Integrador
 
-Se recopila la experiencia vivida en el Proyecto Integrador de la maestría, incluida la maestría en sí, en un video recopilatorio. Duración: 10:00. El video se distribuye en 4 ejes centrales:
+Se recopila la experiencia vivida en el Proyecto Integrador de la maestría, incluida la maestría en sí, en un video recopilatorio. Duración: 8:10. El video se distribuye en 4 ejes centrales:
 
 1. Descripción general de la aplicación ABC Jobs, versiones móvil y web.
 2. Resumen de etapa de planeación y diseño de arquitectura.
