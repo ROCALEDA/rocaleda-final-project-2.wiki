@@ -7,6 +7,9 @@ Se recopila la experiencia vivida en el Proyecto Integrador de la maestría, inc
 3. Lecciones aprendidas del proyecto.
 4. Recopilación de la experiencia vivida de la maestría y conocimientos usados.
 
+![Introducción integrantes](https://github.com/ROCALEDA/rocaleda-final-project-2/assets/98668775/1bfcdee1-d340-4bd1-b096-db8a3a8b1e15)
+
+
 El video completo lo pueden encontrar a continuación:
 
 Enlace: [VoiceThread](https://uniandes.voicethread.com/share/25556109/)
