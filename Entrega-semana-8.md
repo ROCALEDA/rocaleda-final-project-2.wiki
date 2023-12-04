@@ -10,6 +10,6 @@ Se realiza cierre del Sprint en Jira, lo cual cierra también el tablero de trab
 
 ### Video con evidencias del proceso y el producto final desarrollado
 
-WIP
+[Enlace de video](https://uniandes.voicethread.com/share/25556109/)
 
 Detalles del contenido del video los puede ver en la página de la [Wiki](https://github.com/ROCALEDA/rocaleda-final-project-2/wiki/Video-De-Cierre) correspondiente.
