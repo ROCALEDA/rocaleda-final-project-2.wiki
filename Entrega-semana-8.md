@@ -1,6 +1,6 @@
 ## Contenidos Semana 8
 
-Documento de cierre: [PDF] ()
+Documento de cierre: [PDF](https://uniandes-my.sharepoint.com/:b:/g/personal/c_toros_uniandes_edu_co/EVlUNt2ZcahNv7M9PwR2QgoBW81L-dEzBygDMj9ucV2UJw?e=1VRyiA)
 
 ## Cierre del tablero del proyecto
 
